@@ -4,7 +4,7 @@
 
 <!-- VIDEO -->
 
-[![Watch video](skatebrain/video/cover.jpg)](https://youtu.be/s5fWKRR41pA)
+https://github.com/user-attachments/assets/873bcba6-4167-41e7-9d24-553c053401c6
 
 ![skatebrain 1](skatebrain/video/part1.gif)
 ![skatebrain 2](skatebrain/video/part2.gif)
