@@ -4,12 +4,14 @@
 
 <!-- VIDEO -->
 
+[![Watch video](skatebrain/video/cover.jpg)](https://youtu.be/s5fWKRR41pA)
+
 ![skatebrain 1](skatebrain/video/part1.gif)
 ![skatebrain 2](skatebrain/video/part2.gif)
 ![skatebrain 3](skatebrain/video/part3.gif)
 ![skatebrain 4](skatebrain/video/part4.gif)
 
-[Watch video](skatebrain/video/skateboard.mp4)
+[Watch video](https://youtu.be/s5fWKRR41pA)
 
 **skatebrain** is a neural network that rides a skateboard with the **Microduck**: a duck-shaped robot, as tall as a hand, from [Pollen Robotics](https://www.pollen-robotics.com/) (Open Duck Mini). Nobody animated it frame by frame and it isn't remote-controlled joint by joint. The network looks at what the body feels (gyroscope, joint positions, how fast the board is going) and decides 50 times per second how to move its 14 motors.
 
